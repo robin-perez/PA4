@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones Calisthenics</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="img/icoono web.jpg" type="image/x-icon">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</head>
+<body class="pagina-promociones">
+    <header>
+        <audio src="audio/The Fog - Trey Xavier, Rod Kim.mp3" autoplay></audio>
+        <h1 class="logo"><a href="index.html">Pro Calisthenics</a></h1>
+        <nav class="menu-principal">
+            <ul>
+              <li><a href="index.html"><i class="fa-solid fa-dumbbell"></i>INICIO</a></li>
+              <li><a href="nosotros.html"><i class="fa-solid fa-video"></i>NOSOTROS</a></li>
+              <li><a href="blog.html"><i class="fa-solid fa-pencil"></i>BLOG</a></li>
+              <li><a href="galeria.html"><i class="fa-solid fa-image"></i>GALERIA</a></li>
+              <li><a href="videos.html"><i class="fa-solid fa-video"></i>VIDEOS</a></li>
+              <li><a href="promociones.html" class="active"><i class="fa-solid fa-gift"></i>PROMOCIONES</a></li>
+              <li><a href="combos.html"><i class="fa-solid fa-dumbbell"></i>COMBOS</a></li>
+              <li><a href="contactos.html"><i class="fa-regular fa-address-card"></i>CONTACTOS</a></li>
+            </ul>
+        </nav>
+    </header>
+<br><br><br><br><br><br>
+    <main class="promo-contenedor">
+     <h2 class="promo-titulo">Promociones Exclusivas</h2>
+     <p class="promo-subtitulo">El único entrenamiento malo es el que no haces.</p>
+
+      <div class="promo-card animacion-card">
+        <h3>¡Empieza ya!</h3>
+        <p>Tu cuerpo es tu mejor gimnasio, solo necesitas la voluntad para entrenar, hazlo ya.</p>
+        <button id="BotonCupo" class="boton-reclamar">Reclamar Cupón</button>
+      </div>
+    </main>
+
+    <script>
+     $(document).ready(function() {
+       
+        $('#BotonCupo').click(function() {
+            Swal.fire({
+                title: '¡Cupón Activado!',
+                text: 'Muestra el código: CAL-10',
+                icon: 'success', 
+                confirmButtonText: 'Entendido',
+                confirmButtonColor: '#5c4033' 
+            });
+         });
+        });
+   </script>
+    
+</body>
